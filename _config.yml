@@ -1,0 +1,7 @@
+# GitHub Pages builds this repo with Jekyll. The site itself is plain HTML,
+# but these working files must never be published as pages.
+exclude:
+  - CLAUDE.md
+  - "*.md"
+  - .claude
+  - _config.yml
