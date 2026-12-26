@@ -72,7 +72,7 @@ noahmyers.github.io/
 
 | Image | Usage |
 |-------|-------|
-| `noah_speaking.jpeg` | Hero background on homepage (large, 4.3MB) |
+| `noah_speaking.jpeg` | Hero background on homepage; also the share image (og:image) on every page |
 | `noah_speaking_profile.jpeg` | Profile image on speaking page |
 | `noah_square.jpeg` | Sidebar profile photo on homepage |
 | `family.jpg` | About page |
@@ -102,6 +102,16 @@ These appear in the sidebar on the homepage and in footer CTAs:
 - **Google Scholar:** https://scholar.google.com/citations?user=G-64bxcAAAAJ&hl=en
 - **ORCID:** https://orcid.org/0000-0001-5652-0134
 - **UVU Directory:** https://www.uvu.edu/directory/employee/?id=c2dVMzRFTUcrR0xPUXRPUlFWaTNuZz09
+
+## Keeping working files off the site
+
+GitHub Pages still runs Jekyll on this repo (there is no `.nojekyll`), so any `.md` file in the repo is published as a page unless it is excluded. `_config.yml` excludes `CLAUDE.md`, every `*.md` file and `.claude/`. Do not add `.nojekyll`: that would publish the raw `.md` files and `.claude/` instead. Keep notes and plans out of `files/` and `images/`.
+
+## Accessibility and SEO basics
+
+- Every page has a "Skip to main content" link and wraps its content in `<main id="main-content">`. Keep both on new pages.
+- Every main page has `og:image`, `twitter:card` and a canonical link. Add the page to `sitemap.xml` when you add a page.
+- The homepage carries schema.org Person data (JSON-LD) listing the Scholar, ORCID, LinkedIn and UVU profile links. Update it if those links change.
 
 ## Local Development
 
